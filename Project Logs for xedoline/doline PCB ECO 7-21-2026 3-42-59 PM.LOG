@@ -1,0 +1,22 @@
+Removed Pin From Net: NetName=BTN1 Pin=U1-2
+Removed Pin From Net: NetName=BTN2 Pin=U1-3
+Removed Pin From Net: NetName=BTN3 Pin=U1-4
+Removed Pin From Net: NetName=A0 Pin=U1-14
+Change Component DesignItemId : Designator=U1 Old DesignItemId=STM32F103xx_LQFP64 New DesignItemId=STM32F103RBT7
+Change Component Footprint: Designator=U1 Old Footprint=STM32_LQFP64 New Footprint=QFP50P1200X1200X160-64N
+Change Component Comment : Designator=U1 Old Comment=STM32F103xx_LQFP64 New Comment=STM32F103RBT7
+Change Component Description : Designator=U1 Old Description=stm32f103rbt7 New Description=
+Change Component Library : Designator=U1 Old Library=Altium_Lib_by_KhueNguyenCreator.IntLib New Library=STM32F103RBT7.IntLib
+Change component parameters: Designator = "U1" ("U1"); Footprint = "STM32_LQFP64"; UniqueID = "\JZLYAWYC" ("\JZLYAWYC")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "{'manufacturer': u'STMicroelectronics'}"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "STM32F103RBT7"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=A1 Pin=U1-14
+Added Pin To Net: NetName=BTN1 Pin=U1-33
+Added Pin To Net: NetName=BTN2 Pin=U1-34
+Added Pin To Net: NetName=BTN3 Pin=U1-35
+Added Pin To Net: NetName=IRSIGNAL Pin=U1-57
+Add Pin To Net: Unknown Pin: Pin U15-9

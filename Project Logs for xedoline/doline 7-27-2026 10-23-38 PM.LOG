@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=5V Pin=R9-1
+Removed Pin From Net: NetName=3.3V Pin=USB1-1
+Added Pin To Net: NetName=3.3V Pin=R9-1
+Add Pin To Net: Unknown Pin: Pin U15-9
+Added Pin To Net: NetName=5V Pin=USB1-1

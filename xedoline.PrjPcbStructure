@@ -1,0 +1,3 @@
+Record=TopLevelDocument|FileName=dolinechinh.SchDoc|SheetNumber=1
+Record=SheetSymbol|SourceDocument=dolinechinh.SchDoc|Designator=U_motor|SchDesignator=U_motor|FileName=motor.SchDoc|SheetNumber=3|SymbolType=Normal|RawFileName=motor.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 
+Record=SheetSymbol|SourceDocument=dolinechinh.SchDoc|Designator=U_SENSORLINE|SchDesignator=U_SENSORLINE|FileName=SENSORLINE.SchDoc|SheetNumber=2|SymbolType=Normal|RawFileName=SENSORLINE.SchDoc|DesignItemId= |SourceLibraryName= |ObjectKind=Sheet Symbol|RevisionGUID= |ItemGUID= |VaultGUID= 

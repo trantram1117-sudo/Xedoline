@@ -1,0 +1,39 @@
+Change Component DesignItemId : Designator=BT1 Old DesignItemId=Nut Nhan 2 Chan SMD 3x6x2.5 New DesignItemId=BUTT-2
+Change Component DesignItemId : Designator=BT2 Old DesignItemId=Nut Nhan 2 Chan SMD 3x6x2.5 New DesignItemId=BUTT-2
+Change Component DesignItemId : Designator=BT3 Old DesignItemId=Nut Nhan 2 Chan SMD 3x6x2.5 New DesignItemId=BUTT-2
+Change Component Footprint: Designator=BT1 Old Footprint=Nut Nhan 2 Chan SMD 3x6x2.5 New Footprint=SW_BUTT-2
+Change Component Footprint: Designator=BT2 Old Footprint=Nut Nhan 2 Chan SMD 3x6x2.5 New Footprint=SW_BUTT-2
+Change Component Footprint: Designator=BT3 Old Footprint=Nut Nhan 2 Chan SMD 3x6x2.5 New Footprint=SW_BUTT-2
+Change Component Comment : Designator=BT2 Old Comment=Nut Nhan 2 Chan SMD 3x6x2.5 New Comment=BUTT-2
+Change Component Comment : Designator=BT3 Old Comment=Nut Nhan 2 Chan SMD 3x6x2.5 New Comment=BUTT-2
+Change Component Comment : Designator=BT1 Old Comment=Nut Nhan 2 Chan SMD 3x6x2.5 UP New Comment=BUTT-2
+Change Component Designator: OldDesignator=BT1 NewDesignator=BT1 UP
+Change Component Designator: OldDesignator=BT2 NewDesignator=BT2 DOWN
+Change Component Designator: OldDesignator=BT3 NewDesignator=BT3 MODE
+Change Component Description : Designator=BT1 UP Old Description=Nut Nhan 2 Chan SMD 3x6x2.5 New Description=Tactile Switches MINI PUSH BUTTON SWITCH 2-PIN QTY. 4
+Change Component Description : Designator=BT2 DOWN Old Description=Nut Nhan 2 Chan SMD 3x6x2.5 New Description=Tactile Switches MINI PUSH BUTTON SWITCH 2-PIN QTY. 4
+Change Component Description : Designator=BT3 MODE Old Description=Nut Nhan 2 Chan SMD 3x6x2.5 New Description=Tactile Switches MINI PUSH BUTTON SWITCH 2-PIN QTY. 4
+Change Component Library : Designator=BT1 UP Old Library=Altium_Lib_by_KhueNguyenCreator.IntLib New Library=BUTT-2.IntLib
+Change Component Library : Designator=BT2 DOWN Old Library=Altium_Lib_by_KhueNguyenCreator.IntLib New Library=BUTT-2.IntLib
+Change Component Library : Designator=BT3 MODE Old Library=Altium_Lib_by_KhueNguyenCreator.IntLib New Library=BUTT-2.IntLib
+Change component parameters: Designator = "BT1" ("BT1"); Footprint = "Nut Nhan 2 Chan SMD 3x6x2.5"; UniqueID = "\GRGCTRNW" ("\GRGCTRNW")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/BUTT-2/Gravitech/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Gravitech"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "BUTT-2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/BUTT-2/Gravitech/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "BT2" ("BT2"); Footprint = "Nut Nhan 2 Chan SMD 3x6x2.5"; UniqueID = "\BUNSZAYQ" ("\BUNSZAYQ")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/BUTT-2/Gravitech/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Gravitech"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "BUTT-2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/BUTT-2/Gravitech/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "BT3" ("BT3"); Footprint = "Nut Nhan 2 Chan SMD 3x6x2.5"; UniqueID = "\CJTKAKRW" ("\CJTKAKRW")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/BUTT-2/Gravitech/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "Gravitech"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "BUTT-2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/BUTT-2/Gravitech/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"

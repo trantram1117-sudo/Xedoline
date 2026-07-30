@@ -1,0 +1,301 @@
+Removed Pin From Net: NetName=GND Pin=U2-1
+Removed Pin From Net: NetName=NetR16_1 Pin=U2-2
+Removed Pin From Net: NetName=A0 Pin=U2-3
+Removed Pin From Net: NetName=GND Pin=U2-4
+Removed Pin From Net: NetName=GND Pin=U3-1
+Removed Pin From Net: NetName=NetR17_1 Pin=U3-2
+Removed Pin From Net: NetName=A4 Pin=U3-3
+Removed Pin From Net: NetName=GND Pin=U3-4
+Removed Pin From Net: NetName=GND Pin=U4-1
+Removed Pin From Net: NetName=NetR18_1 Pin=U4-2
+Removed Pin From Net: NetName=A8 Pin=U4-3
+Removed Pin From Net: NetName=GND Pin=U4-4
+Removed Pin From Net: NetName=GND Pin=U5-1
+Removed Pin From Net: NetName=NetR22_1 Pin=U5-2
+Removed Pin From Net: NetName=A9 Pin=U5-3
+Removed Pin From Net: NetName=GND Pin=U5-4
+Removed Pin From Net: NetName=GND Pin=U6-1
+Removed Pin From Net: NetName=NetR23_1 Pin=U6-2
+Removed Pin From Net: NetName=A1 Pin=U6-3
+Removed Pin From Net: NetName=GND Pin=U6-4
+Removed Pin From Net: NetName=GND Pin=U7-1
+Removed Pin From Net: NetName=NetR24_1 Pin=U7-2
+Removed Pin From Net: NetName=A5 Pin=U7-3
+Removed Pin From Net: NetName=GND Pin=U7-4
+Removed Pin From Net: NetName=GND Pin=U8-1
+Removed Pin From Net: NetName=NetR27_1 Pin=U8-2
+Removed Pin From Net: NetName=A2 Pin=U8-3
+Removed Pin From Net: NetName=GND Pin=U8-4
+Removed Pin From Net: NetName=GND Pin=U9-1
+Removed Pin From Net: NetName=NetR29_1 Pin=U9-2
+Removed Pin From Net: NetName=A14 Pin=U9-3
+Removed Pin From Net: NetName=GND Pin=U9-4
+Removed Pin From Net: NetName=GND Pin=U10-1
+Removed Pin From Net: NetName=NetR30_1 Pin=U10-2
+Removed Pin From Net: NetName=A6 Pin=U10-3
+Removed Pin From Net: NetName=GND Pin=U10-4
+Removed Pin From Net: NetName=GND Pin=U11-1
+Removed Pin From Net: NetName=NetR33_1 Pin=U11-2
+Removed Pin From Net: NetName=A3 Pin=U11-3
+Removed Pin From Net: NetName=GND Pin=U11-4
+Removed Pin From Net: NetName=GND Pin=U12-1
+Removed Pin From Net: NetName=NetR35_1 Pin=U12-2
+Removed Pin From Net: NetName=A15 Pin=U12-3
+Removed Pin From Net: NetName=GND Pin=U12-4
+Removed Pin From Net: NetName=GND Pin=U13-1
+Removed Pin From Net: NetName=NetR36_1 Pin=U13-2
+Removed Pin From Net: NetName=A7 Pin=U13-3
+Removed Pin From Net: NetName=GND Pin=U13-4
+Change Component Footprint: Designator=U2 Old Footprint=SNR4-2.54-8.7X4.5X5.8MM New Footprint=OPTO_TCRT5000
+Change Component Footprint: Designator=U3 Old Footprint=SNR4-2.54-8.7X4.5X5.8MM New Footprint=OPTO_TCRT5000
+Change Component Footprint: Designator=U4 Old Footprint=SNR4-2.54-8.7X4.5X5.8MM New Footprint=OPTO_TCRT5000
+Change Component Footprint: Designator=U5 Old Footprint=SNR4-2.54-8.7X4.5X5.8MM New Footprint=OPTO_TCRT5000
+Change Component Footprint: Designator=U6 Old Footprint=SNR4-2.54-8.7X4.5X5.8MM New Footprint=OPTO_TCRT5000
+Change Component Footprint: Designator=U7 Old Footprint=SNR4-2.54-8.7X4.5X5.8MM New Footprint=OPTO_TCRT5000
+Change Component Footprint: Designator=U8 Old Footprint=SNR4-2.54-8.7X4.5X5.8MM New Footprint=OPTO_TCRT5000
+Change Component Footprint: Designator=U9 Old Footprint=SNR4-2.54-8.7X4.5X5.8MM New Footprint=OPTO_TCRT5000
+Change Component Footprint: Designator=U10 Old Footprint=SNR4-2.54-8.7X4.5X5.8MM New Footprint=OPTO_TCRT5000
+Change Component Footprint: Designator=U11 Old Footprint=SNR4-2.54-8.7X4.5X5.8MM New Footprint=OPTO_TCRT5000
+Change Component Footprint: Designator=U12 Old Footprint=SNR4-2.54-8.7X4.5X5.8MM New Footprint=OPTO_TCRT5000
+Change Component Footprint: Designator=U13 Old Footprint=SNR4-2.54-8.7X4.5X5.8MM New Footprint=OPTO_TCRT5000
+Change Component Comment : Designator=R13 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R14 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R15 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R19 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R20 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R21 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R25 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R26 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R28 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R31 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R32 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=R34 Old Comment=4.7k New Comment=10k
+Change Component Comment : Designator=U2 Old Comment=OPTICAL-LTH1550-01(4P-8.7X4.5XMM) New Comment=TCRT5000
+Change Component Comment : Designator=U3 Old Comment=OPTICAL-LTH1550-01(4P-8.7X4.5XMM) New Comment=TCRT5000
+Change Component Comment : Designator=U4 Old Comment=OPTICAL-LTH1550-01(4P-8.7X4.5XMM) New Comment=TCRT5000
+Change Component Comment : Designator=U5 Old Comment=OPTICAL-LTH1550-01(4P-8.7X4.5XMM) New Comment=TCRT5000
+Change Component Comment : Designator=U6 Old Comment=OPTICAL-LTH1550-01(4P-8.7X4.5XMM) New Comment=TCRT5000
+Change Component Comment : Designator=U7 Old Comment=OPTICAL-LTH1550-01(4P-8.7X4.5XMM) New Comment=TCRT5000
+Change Component Comment : Designator=U8 Old Comment=OPTICAL-LTH1550-01(4P-8.7X4.5XMM) New Comment=TCRT5000
+Change Component Comment : Designator=U9 Old Comment=OPTICAL-LTH1550-01(4P-8.7X4.5XMM) New Comment=TCRT5000
+Change Component Comment : Designator=U10 Old Comment=OPTICAL-LTH1550-01(4P-8.7X4.5XMM) New Comment=TCRT5000
+Change Component Comment : Designator=U11 Old Comment=OPTICAL-LTH1550-01(4P-8.7X4.5XMM) New Comment=TCRT5000
+Change Component Comment : Designator=U12 Old Comment=OPTICAL-LTH1550-01(4P-8.7X4.5XMM) New Comment=TCRT5000
+Change Component Comment : Designator=U13 Old Comment=OPTICAL-LTH1550-01(4P-8.7X4.5XMM) New Comment=TCRT5000
+Change component parameters: Designator = "R13" ("R13"); Footprint = "tro smd 0805"; UniqueID = "\OKZXYBWF\HKYHPNOD" ("\OKZXYBWF\HKYHPNOD")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005473"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 10k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R14" ("R14"); Footprint = "tro smd 0805"; UniqueID = "\OKZXYBWF\XPPRFAJA" ("\OKZXYBWF\XPPRFAJA")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005473"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 10k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R15" ("R15"); Footprint = "tro smd 0805"; UniqueID = "\OKZXYBWF\SNLYKDMV" ("\OKZXYBWF\SNLYKDMV")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005473"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 10k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R19" ("R19"); Footprint = "tro smd 0805"; UniqueID = "\OKZXYBWF\ORUAYRCZ" ("\OKZXYBWF\ORUAYRCZ")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005473"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 10k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R20" ("R20"); Footprint = "tro smd 0805"; UniqueID = "\OKZXYBWF\SBJWVKRY" ("\OKZXYBWF\SBJWVKRY")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005473"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 10k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R21" ("R21"); Footprint = "tro smd 0805"; UniqueID = "\OKZXYBWF\CEWIRNXP" ("\OKZXYBWF\CEWIRNXP")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005473"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 10k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R25" ("R25"); Footprint = "tro smd 0805"; UniqueID = "\OKZXYBWF\RLWTPVOW" ("\OKZXYBWF\RLWTPVOW")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005473"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 10k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R26" ("R26"); Footprint = "tro smd 0805"; UniqueID = "\OKZXYBWF\BRZQIAWJ" ("\OKZXYBWF\BRZQIAWJ")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005473"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 10k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R28" ("R28"); Footprint = "tro smd 0805"; UniqueID = "\OKZXYBWF\JXLBGLPF" ("\OKZXYBWF\JXLBGLPF")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005473"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 10k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R31" ("R31"); Footprint = "tro smd 0805"; UniqueID = "\OKZXYBWF\OAJLOJFA" ("\OKZXYBWF\OAJLOJFA")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005473"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 10k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R32" ("R32"); Footprint = "tro smd 0805"; UniqueID = "\OKZXYBWF\JZCPHUEP" ("\OKZXYBWF\JZCPHUEP")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005473"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 10k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "R34" ("R34"); Footprint = "tro smd 0805"; UniqueID = "\OKZXYBWF\ACILUYFV" ("\OKZXYBWF\ACILUYFV")
+Change component parameters (AddParameter): Name = "Chung_Loai"; Value = "Dán"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Don_Vi"; Value = "Con"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Kieu_Chan"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ma_Hang"; Value = "MH005473"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "So_Chan"; Value = "2"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Ten_Linh_Kien"; Value = "Tr? 0805 1% 10k"; VariantName = "[No Variations]"
+Change component parameters: Designator = "U2" ("U2"); Footprint = "SNR4-2.54-8.7X4.5X5.8MM"; UniqueID = "\OKZXYBWF\OBEYITWV" ("\OKZXYBWF\OBEYITWV")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TCRT5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "U3" ("U3"); Footprint = "SNR4-2.54-8.7X4.5X5.8MM"; UniqueID = "\OKZXYBWF\OOQLWUZN" ("\OKZXYBWF\OOQLWUZN")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TCRT5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "U4" ("U4"); Footprint = "SNR4-2.54-8.7X4.5X5.8MM"; UniqueID = "\OKZXYBWF\EMXUUTWT" ("\OKZXYBWF\EMXUUTWT")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TCRT5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "U5" ("U5"); Footprint = "SNR4-2.54-8.7X4.5X5.8MM"; UniqueID = "\OKZXYBWF\HNTXZKDJ" ("\OKZXYBWF\HNTXZKDJ")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TCRT5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "U6" ("U6"); Footprint = "SNR4-2.54-8.7X4.5X5.8MM"; UniqueID = "\OKZXYBWF\EKBUEPEN" ("\OKZXYBWF\EKBUEPEN")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TCRT5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "U7" ("U7"); Footprint = "SNR4-2.54-8.7X4.5X5.8MM"; UniqueID = "\OKZXYBWF\XLKDMYHP" ("\OKZXYBWF\XLKDMYHP")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TCRT5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "U8" ("U8"); Footprint = "SNR4-2.54-8.7X4.5X5.8MM"; UniqueID = "\OKZXYBWF\LSDVWONJ" ("\OKZXYBWF\LSDVWONJ")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TCRT5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "U9" ("U9"); Footprint = "SNR4-2.54-8.7X4.5X5.8MM"; UniqueID = "\OKZXYBWF\FEMVUTBY" ("\OKZXYBWF\FEMVUTBY")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TCRT5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "U10" ("U10"); Footprint = "SNR4-2.54-8.7X4.5X5.8MM"; UniqueID = "\OKZXYBWF\MMCYSETG" ("\OKZXYBWF\MMCYSETG")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TCRT5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "U11" ("U11"); Footprint = "SNR4-2.54-8.7X4.5X5.8MM"; UniqueID = "\OKZXYBWF\TSPKWGRF" ("\OKZXYBWF\TSPKWGRF")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TCRT5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "U12" ("U12"); Footprint = "SNR4-2.54-8.7X4.5X5.8MM"; UniqueID = "\OKZXYBWF\GCTTDTGX" ("\OKZXYBWF\GCTTDTGX")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TCRT5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "U13" ("U13"); Footprint = "SNR4-2.54-8.7X4.5X5.8MM"; UniqueID = "\OKZXYBWF\EGGRREIF" ("\OKZXYBWF\EGGRREIF")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = ""; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "TCRT5000"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetR16_1 Pin=U2-A
+Added Pin To Net: NetName=GND Pin=U2-CATH
+Added Pin To Net: NetName=A0 Pin=U2-COLL
+Added Pin To Net: NetName=GND Pin=U2-E
+Added Pin To Net: NetName=NetR17_1 Pin=U3-A
+Added Pin To Net: NetName=GND Pin=U3-CATH
+Added Pin To Net: NetName=A4 Pin=U3-COLL
+Added Pin To Net: NetName=GND Pin=U3-E
+Added Pin To Net: NetName=NetR18_1 Pin=U4-A
+Added Pin To Net: NetName=GND Pin=U4-CATH
+Added Pin To Net: NetName=A8 Pin=U4-COLL
+Added Pin To Net: NetName=GND Pin=U4-E
+Added Pin To Net: NetName=NetR22_1 Pin=U5-A
+Added Pin To Net: NetName=GND Pin=U5-CATH
+Added Pin To Net: NetName=A9 Pin=U5-COLL
+Added Pin To Net: NetName=GND Pin=U5-E
+Added Pin To Net: NetName=NetR23_1 Pin=U6-A
+Added Pin To Net: NetName=GND Pin=U6-CATH
+Added Pin To Net: NetName=A1 Pin=U6-COLL
+Added Pin To Net: NetName=GND Pin=U6-E
+Added Pin To Net: NetName=NetR24_1 Pin=U7-A
+Added Pin To Net: NetName=GND Pin=U7-CATH
+Added Pin To Net: NetName=A5 Pin=U7-COLL
+Added Pin To Net: NetName=GND Pin=U7-E
+Added Pin To Net: NetName=NetR27_1 Pin=U8-A
+Added Pin To Net: NetName=GND Pin=U8-CATH
+Added Pin To Net: NetName=A2 Pin=U8-COLL
+Added Pin To Net: NetName=GND Pin=U8-E
+Added Pin To Net: NetName=NetR29_1 Pin=U9-A
+Added Pin To Net: NetName=GND Pin=U9-CATH
+Added Pin To Net: NetName=A14 Pin=U9-COLL
+Added Pin To Net: NetName=GND Pin=U9-E
+Added Pin To Net: NetName=NetR30_1 Pin=U10-A
+Added Pin To Net: NetName=GND Pin=U10-CATH
+Added Pin To Net: NetName=A6 Pin=U10-COLL
+Added Pin To Net: NetName=GND Pin=U10-E
+Added Pin To Net: NetName=NetR33_1 Pin=U11-A
+Added Pin To Net: NetName=GND Pin=U11-CATH
+Added Pin To Net: NetName=A3 Pin=U11-COLL
+Added Pin To Net: NetName=GND Pin=U11-E
+Added Pin To Net: NetName=NetR35_1 Pin=U12-A
+Added Pin To Net: NetName=GND Pin=U12-CATH
+Added Pin To Net: NetName=A15 Pin=U12-COLL
+Added Pin To Net: NetName=GND Pin=U12-E
+Added Pin To Net: NetName=NetR36_1 Pin=U13-A
+Added Pin To Net: NetName=GND Pin=U13-CATH
+Added Pin To Net: NetName=A7 Pin=U13-COLL
+Added Pin To Net: NetName=GND Pin=U13-E
+Add Pin To Net: Unknown Pin: Pin U15-9

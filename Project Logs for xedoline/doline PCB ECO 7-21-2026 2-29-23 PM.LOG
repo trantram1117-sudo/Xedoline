@@ -1,0 +1,11 @@
+Added Pin To Net: NetName=3.3V Pin=AMS1-2
+Added Pin To Net: NetName=5V Pin=AMS1-3
+Added Pin To Net: NetName=3.3V Pin=AMS1-4
+Added Pin To Net: NetName=5V Pin=C16-1
+Added Pin To Net: NetName=5V Pin=C18-1
+Added Pin To Net: NetName=3.3V Pin=C19-1
+Added Pin To Net: NetName=3.3V Pin=C20-1
+Added Pin To Net: NetName=3.3V Pin=L4-1
+Added Pin To Net: NetName=5V Pin=L5-2
+Add Pin To Net: Unknown Pin: Pin U15-9
+Added Pin To Net: NetName=5V Pin=U17-4
